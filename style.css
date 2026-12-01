@@ -159,6 +159,9 @@ a {
     font-weight: bold;
     letter-spacing: 3px;
 }
+.servicos img{
+    height: 100px; 
+}
 
 .hero-conteudo h2 {
     font-size: clamp(36px, 5vw, 65px);
@@ -268,8 +271,8 @@ a {
 
 .card {
     padding: 40px 25px;
-    background: #1b1b1b;
-    border: 1px solid #292929;
+    background: #000000;
+    border: 1px solid #272626;
     border-radius: 15px;
     text-align: left;
     transition: 0.3s;
